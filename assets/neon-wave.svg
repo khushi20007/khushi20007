@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392" role="img" aria-labelledby="title">
+  <title id="title">Khushi Mehta — AI and ML student and developer</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="48%" r="54%">
+      <stop stop-color="#281335"/>
+      <stop offset="1" stop-color="#09070c"/>
+    </radialGradient>
+    <linearGradient id="neon">
+      <stop stop-color="#ff38b8"/>
+      <stop offset=".5" stop-color="#a855f7"/>
+      <stop offset=".85" stop-color="#00eaff"/>
+      <stop offset="1" stop-color="#52acff"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="392" rx="12" fill="url(#glow)"/>
+  <g fill="#ff38b8" opacity=".63">
+    <circle cx="35" cy="21" r="4"/><circle cx="398" cy="2" r="4"/><circle cx="677" cy="11" r="4"/>
+    <circle cx="8" cy="305" r="4"/><circle cx="119" cy="380" r="4"/><circle cx="203" cy="348" r="4"/>
+    <circle cx="287" cy="316" r="4"/><circle cx="482" cy="359" r="4"/><circle cx="566" cy="326" r="4"/>
+    <circle cx="760" cy="371" r="4"/><circle cx="845" cy="337" r="4"/>
+  </g>
+  <g fill="#00eaff" opacity=".6">
+    <circle cx="22" cy="105" r="2"/><circle cx="139" cy="73" r="2"/><circle cx="223" cy="41" r="2"/>
+    <circle cx="334" cy="116" r="2"/><circle cx="501" cy="51" r="2"/><circle cx="696" cy="95" r="2"/>
+    <circle cx="780" cy="62" r="2"/><circle cx="892" cy="138" r="2"/>
+  </g>
+  <g fill="#a855f7" opacity=".65">
+    <circle cx="73" cy="189" r="2"/><circle cx="184" cy="265" r="2"/><circle cx="352" cy="200" r="2"/>
+    <circle cx="515" cy="243" r="2"/><circle cx="715" cy="179" r="2"/><circle cx="825" cy="254" r="2"/>
+    <circle cx="909" cy="222" r="2"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui, Arial, sans-serif">
+    <text x="460" y="78" fill="#00eaff" font-size="26" letter-spacing="6">HELLO, WORLD!</text>
+    <text x="460" y="176" fill="url(#neon)" font-size="74" font-weight="850">KHUSHI MEHTA</text>
+    <text x="460" y="233" fill="#e9d9f4" font-size="25">AI &amp; ML STUDENT • DEVELOPER</text>
+    <text x="460" y="284" fill="#f67cc9" font-size="23">Turning ideas into intelligent solutions</text>
+  </g>
+  <path d="M0 338 Q230 230 460 338 T920 338" fill="none" stroke="url(#neon)" stroke-width="5"/>
+  <path d="M0 365 Q230 257 460 365 T920 365" fill="none" stroke="url(#neon)" stroke-width="2.5" opacity=".34"/>
+</svg>

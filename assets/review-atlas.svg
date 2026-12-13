@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="144" viewBox="0 0 920 144">
+  <defs>
+    <linearGradient id="card">
+      <stop stop-color="#21102e"/>
+      <stop offset="1" stop-color="#100b19"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="142" rx="13" fill="url(#card)" stroke="#a855f7" stroke-width="2"/>
+  <g font-family="system-ui, Arial, sans-serif">
+    <text x="25" y="47" font-size="29" font-weight="750" fill="#ff80cb">Review Atlas</text>
+    <text x="25" y="79" font-size="19" fill="#e9d9f4">Amazon review scraping and sentiment analysis with TextBlob</text>
+    <text x="25" y="115" font-size="18" font-weight="650" fill="#00eaff">Open repository ↗</text>
+  </g>
+</svg>
