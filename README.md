@@ -53,4 +53,4 @@
 
 ## Contribution Arcade
 
-![Mint-green snake animation](./assets/contribution-snake.svg)
+![Mint-green snake animation](https://raw.githubusercontent.com/khushi20007/khushi20007/neon-snake/contribution-snake.svg)
