@@ -1,4 +1,4 @@
-<p align="center">
+=<p align="center">
   <a href="https://github.com/khushi20007"><img src="./assets/neon-wave.svg" width="100%" alt="Khushi Mehta"></a>
 </p>
 
@@ -36,8 +36,9 @@ I'm an AI and Machine Learning engineering student who enjoys building AI-powere
 ## GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khushi20007&amp;show_icons=true&amp;bg_color=111020&amp;title_color=00EAFF&amp;icon_color=00EAFF&amp;text_color=E9DDFF&amp;border_color=A855F7&amp;border_radius=16&amp;hide_rank=true" alt="GitHub stats for Khushi">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi20007&amp;langs_count=10&amp;layout=compact&amp;bg_color=111020&amp;title_color=00EAFF&amp;text_color=E9DDFF&amp;border_color=A855F7&amp;card_radius=16&amp;size_weight=1&amp;count_weight=0" alt="Most used languages by percentage">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khushi20007&show_icons=true&bg_color=111020&title_color=00EAFF&icon_color=00EAFF&text_color=E9DDFF&border_color=A855F7&border_radius=16&hide_rank=true" alt="GitHub stats for Khushi">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi20007&langs_count=10&layout=compact&bg_color=111020&title_color=00EAFF&text_color=E9DDFF&border_color=A855F7&border_radius=16&size_weight=1&count_weight=0" alt="Most used languages by percentage">
 </p>
 
 <p align="center">
