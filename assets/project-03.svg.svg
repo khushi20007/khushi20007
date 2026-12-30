@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111020"></stop>
+      <stop offset="100%" stop-color="#241344"></stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00EAFF"></stop>
+      <stop offset="100%" stop-color="#A855F7"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"></rect>
+  <rect x="3" y="3" width="1194" height="294" rx="20" fill="none" stroke="#A855F7" stroke-opacity=".6"></rect>
+  <text x="65" y="105" fill="#00EAFF" font-size="22" font-family="Arial">PROJECT 03 · BUSINESS INTELLIGENCE</text>
+  <text x="65" y="175" fill="#FFFFFF" font-size="53" font-weight="bold" font-family="Arial">Vyapaar Insights</text>
+  <text x="65" y="220" fill="#D8CBEA" font-size="23" font-family="Arial">Sales Analytics · Profitability · Interactive Dashboard</text>
+  <g fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M780 215 L850 160 L915 185 L985 105 L1050 130 L1120 65"></path>
+    <path d="M790 245 H1130" stroke-opacity=".35" stroke-width="3"></path>
+  </g>
+  <g fill="#00EAFF">
+    <circle cx="850" cy="160" r="7"></circle>
+    <circle cx="985" cy="105" r="7"></circle>
+    <circle cx="1120" cy="65" r="7"></circle>
+  </g>
+</svg>
