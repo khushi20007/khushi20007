@@ -1,4 +1,4 @@
-=<p align="center">
+<p align="center">
   <a href="https://github.com/khushi20007"><img src="./assets/neon-wave.svg" width="100%" alt="Khushi Mehta"></a>
 </p>
 
